@@ -1,2 +1,3 @@
 # lecx6138_pythoncodes
-A collection of the 9 python code blocks used throughout my pipeline report (appendix G).
+Python scripts 1–9 in the order they were run in the study (see report Appendix G).
+Code written with AI assistance (see report Appendix A).
